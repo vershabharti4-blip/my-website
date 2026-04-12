@@ -1,33 +1,100 @@
 body {
   margin: 0;
-  font-family:Arial;
+  font-family: Arial, sans-serif;
 }
+
  nav {
+   position: fixed;
+   top: 0;
+   width: 100%
    background: #333;
    color: white;
-   padding: 10px;
+   padding: 15px;
    display: flex;
-   justify-content: space-between;
+   justify-content: center;
+   z-index: 1000;
 } 
  
 nav a {
    color: white;
-   margin: 10px;
+   margin: 0 15px;
    text-decoration: none;
+   font-weight: bold;
+}
+
+nav a:hover {
+   color: #00d4ff;
 }
 
 section {
-   padding:50px;
-   text-align:center;
+   padding:60px;
+   text-align: center;
+   max-width: 800px;
+   margin: 20px auto;
+   box-shadow: 0 4px 10px rgba(0,0,0,0,1);
+   border-radius: 10px;
 }
 
 #home {
-   background: lightblue;
+   background: linear-gradient(to right, #6dd5ed, #2193b0);
 }
 
-button {
-  padding:10px;
-  background: blue;
+button:hover {
+  background-color: blue;
   color: white;
   border: none;
 }
+#projects {
+ 
+ padding: 40px;
+ 
+ text-align: center;
+
+}
+
+
+.project-card {
+ 
+  background: #f5f5f5;
+ 
+  margin: 10px;
+
+  padding: 20px;
+ 
+  border-radius: 10px;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+ 
+  transition: 0.3s;
+}
+ project-card:hover {
+ 
+  transform: scale(1.05);
+
+
+.bar {
+
+  width: 80%;
+ 
+  background: #ddd;
+ 
+  margin: 10px auto;
+
+}
+
+
+
+.bar div {
+ 
+  height: 10px;
+
+  background: blue;
+
+}
+
+
+.html { width: 80%; }
+
+.css { width: 70%; }
+
+.js { width: 60%; }
