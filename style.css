@@ -1,100 +1,56 @@
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-}
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
 
- nav {
-   position: fixed;
-   top: 0;
-   width: 100%
-   background: #333;
-   color: white;
-   padding: 15px;
-   display: flex;
-   justify-content: center;
-   z-index: 1000;
-} 
+<body>
+
+<!-- Navbar -->
+<nav>
+ <h2>versha</h2>
+ <div>
+   <a href="#home">Home</a>
+   <a href="#about">About</a>
+   <a href="#skills">Skills</a>
+   <a href="#projects">Projects</a>
+   <a href="#contact">Contact</a>
+ </div>
+</nav>
+
+<!--Home -->
+<section id="home">
+ <h1>Hi, I'm Versha </h1>
+ <p>web Developer</p>
+ <button>Download CV</button>
+</section>
+
+<!--About -->
+<section id="about">
+ <h2>About Me</h2>
+ <p> I’m Versha Bharti,i am the student learning web development,
+ a Computer Engineering student passionate about technology and web development.
+ I have knowledge of HTML, CSS, JavaScript, and basic programming concepts.
+ I enjoy building responsive websites and continuously improving my technical skills through projects and learning.</p>
+</section>
+
+<!--Skills -->
+<section id="skills">
+ <h2>Skills</h2>
+ <ul>
+   <li>HTML</li>
+   <li>CSS</li>
+   <li>Java</li>
+  </ul>
+ </section>
+<section id="projects">
  
-nav a {
-   color: white;
-   margin: 0 15px;
-   text-decoration: none;
-   font-weight: bold;
-}
-
-nav a:hover {
-   color: #00d4ff;
-}
-
-section {
-   padding:60px;
-   text-align: center;
-   max-width: 800px;
-   margin: 20px auto;
-   box-shadow: 0 4px 10px rgba(0,0,0,0,1);
-   border-radius: 10px;
-}
-
-#home {
-   background: linear-gradient(to right, #6dd5ed, #2193b0);
-}
-
-button:hover {
-  background-color: blue;
-  color: white;
-  border: none;
-}
-#projects {
+ <h2>My Projects</h2>
+  
  
- padding: 40px;
- 
- text-align: center;
 
-}
-
-
-.project-card {
- 
-  background: #f5f5f5;
- 
-  margin: 10px;
-
-  padding: 20px;
- 
-  border-radius: 10px;
-
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
- 
-  transition: 0.3s;
-}
- project-card:hover {
- 
-  transform: scale(1.05);
-
-
-.bar {
-
-  width: 80%;
- 
-  background: #ddd;
- 
-  margin: 10px auto;
-
-}
-
-
-
-.bar div {
- 
-  height: 10px;
-
-  background: blue;
-
-}
-
-
-.html { width: 80%; }
-
-.css { width: 70%; }
-
-.js { width: 60%; }
+ <div class="project-card">
+   
+   <h3>Timer App</h3>
+    
